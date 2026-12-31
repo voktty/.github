@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/voktty/voktty/main/voktty-svg.svg" width="128" height="128" alt="Voktty" />
+<img src="https://raw.githubusercontent.com/sergewinters/voktty/main/voktty-svg.svg" width="128" height="128" alt="Voktty" />
 
 # Voktty
 
@@ -8,17 +8,17 @@
 
 <a href="https://voktty.dev"><img src="https://img.shields.io/badge/Website-voktty.dev-2563EB?style=for-the-badge" alt="Website"></a>
 <a href="https://voktty.dev/docs"><img src="https://img.shields.io/badge/Docs-read-0F172A?style=for-the-badge" alt="Docs"></a>
-<a href="https://github.com/voktty/voktty/releases/latest"><img src="https://img.shields.io/badge/Download-latest-16A34A?style=for-the-badge" alt="Download"></a>
+<a href="https://github.com/sergewinters/voktty/releases/latest"><img src="https://img.shields.io/badge/Download-latest-16A34A?style=for-the-badge" alt="Download"></a>
 
-<img src="https://img.shields.io/github/v/release/voktty/voktty?label=version&color=blue" alt="version" />
-<img src="https://img.shields.io/github/downloads/voktty/voktty/total?label=downloads&color=blue" alt="downloads" />
-<img src="https://img.shields.io/github/stars/voktty/voktty?style=flat&color=yellow" alt="stars" />
+<img src="https://img.shields.io/github/v/release/sergewinters/voktty?label=version&color=blue" alt="version" />
+<img src="https://img.shields.io/github/downloads/sergewinters/voktty/total?label=downloads&color=blue" alt="downloads" />
+<img src="https://img.shields.io/github/stars/sergewinters/voktty?style=flat&color=yellow" alt="stars" />
 <img src="https://img.shields.io/badge/license-Apache--2.0-green" alt="license" />
 <img src="https://img.shields.io/badge/platform-macOS%20%7C%20Linux%20%7C%20Windows-lightgrey" alt="platform" />
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/voktty/voktty/main/docs/images/voktty_mAWbBJ9q4Y.png" width="820" alt="Voktty workspace" />
+<img src="https://raw.githubusercontent.com/sergewinters/voktty/main/docs/images/voktty_mAWbBJ9q4Y.png" width="820" alt="Voktty workspace" />
 
 <sub>Terminal, AI assistant and multi-environment session picker</sub>
 
@@ -78,10 +78,10 @@ Open-source, terminal-first and **AI-native**. About **7–8 MB** on disk, **no 
 
 ```bash
 # Windows, macOS and Linux: grab the installer from the latest release
-# https://github.com/voktty/voktty/releases/latest
+# https://github.com/sergewinters/voktty/releases/latest
 
 # Nix / NixOS
-nix profile install github:voktty/voktty
+nix profile install github:sergewinters/voktty
 ```
 
 Voktty auto-updates from GitHub Releases. Then add your favourite model (OpenAI, Anthropic, Gemini, Ollama, LM Studio…) and you're ready to go.
@@ -90,20 +90,20 @@ Voktty auto-updates from GitHub Releases. Then add your favourite model (OpenAI,
 
 | Repository | Description |
 |---|---|
-| [**voktty/voktty**](https://github.com/voktty/voktty) | The terminal workspace: Tauri 2 + Rust + React 19. |
-| [**voktty/extensions**](https://github.com/voktty/extensions) | Extension ecosystem: AI, automation and remote workflows from your command line. |
+| [**sergewinters/voktty**](https://github.com/sergewinters/voktty) | The terminal workspace: Tauri 2 + Rust + React 19. |
+| [**sergewinters/extensions**](https://github.com/sergewinters/extensions) | Extension ecosystem: AI, automation and remote workflows from your command line. |
 
 ## Contribute
 
-Issues, ideas and pull requests are welcome. Start with the [contributing guide](https://github.com/voktty/voktty/blob/main/CONTRIBUTING.md), and give us a ⭐ if Voktty makes your day easier.
+Issues, ideas and pull requests are welcome. Start with the [contributing guide](https://github.com/sergewinters/voktty/blob/main/CONTRIBUTING.md), and give us a ⭐ if Voktty makes your day easier.
 
 ---
 
 <div align="center">
 
-### 🔨 Crafted by ForgeNEX
+### 🔨 Crafted by Sergio Vargas
 
-Voktty is built and maintained by **[ForgeNEX](https://github.com/ForgeNEX)**, a Spanish team of software engineers specialised in React, PHP, Rust/Tauri, Azure, AWS, Microsoft and Docker.
+Voktty is created and maintained by **Sergio Vargas ([@sergewinters](https://github.com/sergewinters))**, founder of [ForgeNEX](https://www.forgenex.com/).
 
 Need custom software, cloud architecture or IT consulting?
 
